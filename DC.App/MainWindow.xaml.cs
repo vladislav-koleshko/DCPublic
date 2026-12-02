@@ -17,7 +17,7 @@ public partial class MainWindow : Window
     private readonly (string Name, IPowSolver Solver)[] _implementations =
     [
         ("Baseline", new PowSolver()),
-        // here you can add your solver
+        ("Koleshko", new KoleshkoPowSolver())
     ];
     private readonly TaskRow[] _rows = Enumerable.Range(0, TaskCount).Select(id => new TaskRow(id)).ToArray();
     private readonly Stopwatch _liveElapsed = new();
